@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><art-website></title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+
+</head>
+<body>
+    <section class="header">
+        <nav>
+            <a href="index.html"><img src="images/logo.jpg" class="logo"></a>
+            <div class="nav-links" id="navLinks">
+                <i class="fa fa-times" id="closeMenu" onclick="hideMenu()"></i>
+                <ul>
+                    <li><a href="">HOME</a></li>
+                    <li><a href="">ABOUT</a></li>
+                    <li><a href="">GALLERY</a></li>
+                    <li><a href="">CONTACT</a></li>
+                    
+                </ul>
+            </div> 
+            <i class="fa fa-bars" id="openMenu" onclick="showMenu()"></i>   
+        </nav>
+<div class="text-box">
+    <h1>Abhi Art Gallery</h1>
+    <p>
+        Welcome to my art gallery where I share my handmade artworks inspired by culture,
+        tradition, and imagination.<br>Each artwork tells a unique story through colors and forms.
+    </p>
+    <a href="" class="hero-btn">Visit Gallery</a>
+</div>
+    </section>
+<!--------------------------art-------------------->
+<section class="art">
+    <h1>Types of Arts</h1>
+    <p>Explore various forms of artistic expression including painting,  drawing, and  pastels art.</p>
+
+    <div class="row">
+        <div class="art-col">
+            <h3>Painting</h3>
+            <p>Oil and watercolor paintings showcasing vibrant colors and detailed brushstrokes.</p>
+        </div>
+    
+        <div class="art-col">
+            <h3>Drawing</h3>
+            <p>Various drawing techniques including charcoal, ink, and digital illustrations.</p>
+        </div>
+        <div class="art-col">
+            <h3>Pastels Art</h3>
+            <p>Soft and oil pastels artworks featuring rich colors and smooth blending.</p>
+        </div>
+    </div>
+</section>
+
+<!------------------------------art materials-------------------->
+<section class="art-materials">
+    <h1>Art-Materials</h1>
+    <p>Explore the essential tools and supplies used in creating various forms of art, from traditional paints and brushes to digital tablets and software.</p>
+     
+     <div class="row">
+        <div class="art-materials-col">
+            <img src="images/art90.jpg">
+            <div class="layer">
+                <h3>For Painting</h3>
+            </div>
+        </div>
+
+        <div class="art-materials-col">
+            <img src="images/art91.jpg">
+            <div class="layer">
+                <h3>For Pastels</h3>
+            </div>    
+        </div>
+
+        <div class="art-materials-col">
+            <img src="images/art92.jpg">
+            <div class="layer">
+                <h3>For Drawing</h3>
+        </div>        
+    
+     </div>
+</section>
+
+<!------------------art block---------------------------------->
+<section class="art-block">
+    <h1>Arts</h1>
+    <p>Click on the images to view more details about each art form.</p>
+    
+    <div class="row">
+        <div class="art-block-col">
+            <img src="images/art94.jpg">
+            <h3>Painting Art Blocks</h3>
+            <p>Durable wooden blocks perfect for carving and painting.</p>
+        </div>
+
+        <div class="art-block-col">
+            <img src="images/art93.jpg">
+            <h3>Pastels Art Blocks</h3>
+            <p>Lightweight foam blocks ideal for sculpting and modeling.</p>
+        </div>
+
+        <div class="art-block-col">
+            <img src="images/art95.jpg">
+            <h3>Pencil Art Blocks</h3>
+            <p>Malleable clay blocks suitable for detailed sculpting work.</p>
+        </div>
+    </div>
+</section>
+
+<!--------------------------customise-art-------------------->
+<section class="customise-art">
+    <h1>Customise Your Art</h1>
+    <p>Create personalized artworks by choosing your own colors, styles, and themes. Let your creativity shine!</p>
+
+    <div class="row">
+        <div class="customise-art-col">
+            <img src="images/art96.jpg">
+            <div>
+                <p>
+                   After receiving the artwork, I was really impressed by the detailing and finish. It looked even better in real life.
+                </p>
+                <h3>Ram</h3>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star-o"></i>
+                <i class="fa-regular fa-star"></i>
+            </div>
+        </div>
+        <div class="customise-art-col">
+            <img src="images/art97.jpg">
+            <div>
+                <p>
+                   I received the artwork safely and on time. It was a personalised gift, and the final result was absolutely beautiful.
+                </p>
+                <h3>Varun</h3>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star-o"></i>
+                <i class="fa-regular fa-star"></i>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!--------call to action-------->
+
+<section class="cta">
+    <h1>Ready to Create Your Own Art?</h1>
+    <a href="" class="hero-btn">Contact US</a>
+</section>
+
+<!--------------------------footer-------------------->
+<section class="footer">
+    <h4>About Us</h4>
+    <p>Abhi Art Gallery is dedicated to showcasing the beauty and diversity of art. We believe in the power of creativity to inspire and connect people from all walks of life.</p>
+    <div class="icons">
+        <i class="fa-brands fa-facebook"></i>
+        <i class="fa-brands fa-twitter"></i>
+        <i class="fa-brands fa-instagram"></i>
+    </div>
+    <p>Made with <i class="fa-regular fa-heart"></i> by Abhi</p>
+</section>
+
+<!------------- JavaScript for Toggle Menu ------------------------>
+<script>
+    var navLinks = document.getElementById("navLinks");
+    var menuIcon = document.getElementById("menuIcon");
+    var closeIcon = document.getElementById("closeIcon");
+
+    function showMenu() {
+        navLinks.style.right = "0";
+        menuIcon.style.display = "none";   // hide ☰
+        closeIcon.style.display = "block"; // show ✖
+    }
+
+    function hideMenu() {
+        navLinks.style.right = "-200px";
+        menuIcon.style.display = "block";  // show ☰
+        closeIcon.style.display = "none";  // hide ✖
+    }
+</script>
+
+</body>
+</html>
